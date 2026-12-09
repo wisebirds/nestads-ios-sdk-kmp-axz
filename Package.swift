@@ -23,8 +23,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "NestAdsSDK_KMP",
-            url: "https://github.com/wisebirds/nestads-ios-sdk-kmp-axz/releases/download/3.0.1/NestAdsSDK_KMP.xcframework.zip",
-            checksum: "679bbfdd28780c266353e23c8f7cb4fd317a3dd158ea4410427ac495f4110cf3"
+            url: "https://github.com/wisebirds/nestads-ios-sdk-kmp-axz/releases/download/3.0.2/NestAdsSDK_KMP.xcframework.zip",
+            checksum: "302cc1893f7827057c49e091413e1e7253271c87d6bae6771e2227edf4e7368c"
         ),
     ]
 )
